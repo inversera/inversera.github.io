@@ -1,5 +1,5 @@
 import siteData from "../../data/data.json";
-import { Factory, Hospital, Landmark, Store } from "lucide-react";
+import { Factory, Hospital, Landmark, Store, ShieldCheck } from "lucide-react";
 
 type IndustryCard = {
   id: string;
@@ -56,6 +56,8 @@ function IndustryIcon({ name }: { name: string }) {
       return <Factory {...props} />;
     case "store":
       return <Store {...props} />;
+    case "shield-check":
+      return <ShieldCheck {...props} />;
     default:
       return <Factory {...props} />;
   }
@@ -99,7 +101,7 @@ export default function Industries() {
         </div>
 
         {/* Industry cards */}
-        <div className="mt-4 grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-4 grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-2">
           {sectionData.cards.map((card) => (
             <a
               key={card.id}

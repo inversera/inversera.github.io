@@ -1,0 +1,206 @@
+{
+  "id": "industries",
+  "name": "Industries We Serve",
+  "eyebrow": "Industries We Serve",
+  "heading": {
+    "text": "Domain Expertise That Drives Real Impact",
+    "parts": [
+      {
+        "text": "Domain Expertise That",
+        "highlight": false
+      },
+      {
+        "text": "Drives Real Impact",
+        "highlight": true
+      }
+    ]
+  },
+  "description": "Our proven experience across key industries helps organizations innovate, stay compliant and achieve sustainable growth.",
+  "cards": [
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "description": "Secure, compliant and scalable technology solutions powered by intelligent healthcare innovation.",
+      "icon": "hospital",
+      "href": "#healthcare"
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance",
+      "description": "Transforming insurance operations through digital innovation, AI and customer-centric technology.",
+      "icon": "shield-check",
+      "href": "#insurance"
+    },
+    {
+      "id": "financial-services",
+      "title": "Financial Services",
+      "description": "Innovative and compliance-ready solutions in a dynamic financial landscape.",
+      "icon": "landmark",
+      "href": "#financial-services"
+    },
+    {
+      "id": "manufacturing",
+      "title": "Manufacturing",
+      "description": "Keep your operations efficient and connected.",
+      "icon": "factory",
+      "href": "#manufacturing"
+    },
+    {
+      "id": "retail-ecommerce",
+      "title": "Retail & E-commerce",
+      "description": "Technology that supports your growth, online and offline.",
+      "icon": "store",
+      "href": "#retail-ecommerce"
+    }
+  ],
+  "industryDetails": {
+    "healthcare": {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "solutions": [
+        {
+          "id": "predictive-healthcare-ai",
+          "title": "Predictive Healthcare AI",
+          "description": "Leverage predictive analytics and artificial intelligence to enable smarter healthcare decisions, improve patient outcomes and support proactive care.",
+          "status": "content-pending"
+        }
+      ]
+    },
+    "insurance": {
+      "id": "insurance",
+      "eyebrow": "Insurance Technology Solutions",
+      "title": "Transforming Insurance Through Digital Innovation",
+      "overview": {
+        "heading": "Driving the Digital Transformation of Insurance",
+        "description": [
+          "Both general and life insurance industries are experiencing a wave of emerging digital technologies. Traditional insurers are under increasing pressure to adapt to a rapidly evolving market that demands agility, innovation and technology adoption.",
+          "Inefficiencies across the traditional insurance value chain and excessive dependence on manual processes make innovation challenging and insurance products expensive. InsurTech companies are leading this transformation by leveraging technology to streamline insurance processes and introduce more innovative products.",
+          "Digital technologies are helping make the insurance industry more efficient, transparent and customer-centric, ultimately creating better experiences and outcomes for policyholders."
+        ]
+      },
+      "transformationCapabilities": {
+        "heading": "Enabling the Next Generation of Insurance",
+        "description": "We help insurance organizations modernize operations, enhance customer experiences and accelerate digital transformation.",
+        "cards": [
+          {
+            "id": "digital-first-operations",
+            "title": "Digital First Operations",
+            "description": "Transform operations through omnichannel solutions, self-service portals and custom-built applications.",
+            "icon": "workflow"
+          },
+          {
+            "id": "end-to-end-testing",
+            "title": "End-to-End Testing",
+            "description": "Improve the overall quality, reliability and performance of insurance systems and business processes.",
+            "icon": "test-tube"
+          },
+          {
+            "id": "cx-underwriting-claims",
+            "title": "CX-Driven Underwriting & Claims",
+            "description": "Deliver seamless customer experiences across underwriting and claims management to build trust, loyalty and long-term business success.",
+            "icon": "heart-handshake"
+          },
+          {
+            "id": "ai-in-insurance",
+            "title": "AI in Insurance",
+            "description": "Leverage AI-driven automation and intelligent IT service management to optimize service tickets, reduce operational costs and improve ROI.",
+            "icon": "brain-circuit"
+          }
+        ]
+      },
+      "digitalServices": {
+        "eyebrow": "Digital Services",
+        "heading": "Technology Solutions Built Around the Modern Insurer",
+        "description": [
+          "We collaborate closely with our customers across the insurance industry to help them address today's challenges while preparing for tomorrow's opportunities.",
+          "Our success mantra is to help insurance companies unlock the potential of digital technologies, make end customers the pivot of their businesses and achieve sustainable growth and operational excellence.",
+          "We specialize in core application development, customer experience, cloud migration, application support and testing services for the insurance industry.",
+          "Our experts help insurance organizations optimize operations and improve overall performance through scalable, reliable and cost-effective technology solutions.",
+          "With cloud computing expertise, we help insurers modernize infrastructure, improve scalability, reduce costs and increase operational efficiency.",
+          "We also help design and implement customer experience strategies tailored to each insurer's specific business needs and goals."
+        ],
+        "services": [
+          {
+            "id": "core-application-development",
+            "title": "Core Application Development",
+            "description": "Develop and modernize insurance applications aligned with business requirements."
+          },
+          {
+            "id": "customer-experience",
+            "title": "Customer Experience",
+            "description": "Create intuitive digital experiences across customer journeys and insurance touchpoints."
+          },
+          {
+            "id": "cloud-migration",
+            "title": "Cloud Migration",
+            "description": "Modernize insurance technology infrastructure for improved scalability, efficiency and cost optimization."
+          },
+          {
+            "id": "application-support",
+            "title": "Application Support",
+            "description": "Ensure business continuity through reliable application maintenance and support."
+          },
+          {
+            "id": "testing-quality-assurance",
+            "title": "Testing & Quality Assurance",
+            "description": "Improve application quality, reliability and performance through comprehensive testing."
+          }
+        ]
+      },
+      "expertise": {
+        "heading": "Our Insurance Domain & Technology Expertise",
+        "description": "A combination of deep insurance domain knowledge and technology capabilities helps us deliver solutions across the insurance value chain.",
+        "domain": {
+          "title": "Insurance Domain Expertise",
+          "items": [
+            {
+              "id": "general-insurance",
+              "title": "General Insurance",
+              "description": "Home, Personal, Car and Travel Insurance"
+            },
+            {
+              "id": "life-group-insurance",
+              "title": "Life & Group Insurance",
+              "description": "Technology solutions supporting life and group insurance operations."
+            },
+            {
+              "id": "claim-processing",
+              "title": "Claims Processing",
+              "description": "Solutions supporting efficient and streamlined claims processing."
+            },
+            {
+              "id": "back-office-applications",
+              "title": "Back-office Applications",
+              "description": "Applications supporting insurance administration and operational workflows."
+            }
+          ]
+        },
+        "technology": {
+          "title": "Technology Expertise",
+          "items": [
+            {
+              "id": "as2-policy-asia",
+              "name": "AS2",
+              "description": "Policy Asia System for General Insurance business."
+            },
+            {
+              "id": "as3-life-asia",
+              "name": "AS3",
+              "description": "Life Asia System for Life Insurance business."
+            },
+            {
+              "id": "frontend",
+              "name": "Frontend Technologies",
+              "technologies": ["React JS", "Node JS", "Java"]
+            },
+            {
+              "id": "backend",
+              "name": "Backend Technologies",
+              "technologies": ["Oracle"]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

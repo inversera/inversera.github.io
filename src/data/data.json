@@ -3,28 +3,16 @@
     "name": "InversEra",
     "navigation": [
       {
-        "label": "Services",
-        "href": "#services"
-      },
-      {
-        "label": "Industries",
-        "href": "#industries"
-      },
-      {
         "label": "Why Us",
-        "href": "#why-inversera"
+        "href": "/why-inversera/"
       },
       {
         "label": "Our Story",
-        "href": "#our-story"
+        "href": "/our-story/"
       },
       {
         "label": "Careers",
-        "href": "#careers"
-      },
-      {
-        "label": "Resources",
-        "href": "#resources"
+        "href": "/careers/"
       }
     ],
     "headerCta": {
@@ -263,31 +251,31 @@
           "title": "IT Staffing & Team Augmentation",
           "description": "Access skilled professionals on-demand and scale your team quickly.",
           "icon": "users",
-          "href": "#staff-augmentation",
+          "href": "/services/it-staffing-team-augmentation/",
           "linkLabel": "Explore IT Staffing",
           "linkIcon": "arrow-right"
         },
         {
           "id": "cloud-azure",
-          "title": "Cloud & Azure Solutions",
+          "title": "Cloud Solutions & Migration",
           "description": "Design, migrate and manage secure, scalable cloud environments.",
           "icon": "cloud",
-          "href": "#cloud-azure",
+          "href": "/services/engineering-services/",
           "linkLabel": "Explore Cloud Solutions",
           "linkIcon": "arrow-right"
         },
         {
-          "id": "application-development",
-          "title": "Application Development",
-          "description": "Custom software solutions tailored to your business needs.",
+          "id": "engineering-services",
+          "title": "Engineering Services",
+          "description": "Website & Application development tailored to your business needs. Leveraging AI to helps faster development",
           "icon": "code",
-          "href": "#application-development",
+          "href": "/services/engineering-services/",
           "linkLabel": "Explore Application Development",
           "linkIcon": "arrow-right"
         },
         {
           "id": "managed-it",
-          "title": "Managed IT Services",
+          "title": "Managed IT Services – ITSM AI/RPA Solutions",
           "description": "Proactive support and maintenance to keep your business running smoothly.",
           "icon": "shield-check",
           "href": "#managed-it",
@@ -425,25 +413,11 @@
           "href": "#healthcare"
         },
         {
-          "id": "financial-services",
-          "title": "Financial Services",
-          "description": "Innovative and compliance-ready solutions in a dynamic financial landscape.",
-          "icon": "landmark",
-          "href": "#financial-services"
-        },
-        {
-          "id": "manufacturing",
-          "title": "Manufacturing",
-          "description": "Keep your operations efficient and connected.",
-          "icon": "factory",
-          "href": "#manufacturing"
-        },
-        {
-          "id": "retail-ecommerce",
-          "title": "Retail & E-commerce",
-          "description": "Technology that supports your growth, online and offline.",
-          "icon": "store",
-          "href": "#retail-ecommerce"
+          "id": "insurance",
+          "title": "Insurance",
+          "description": "Transforming insurance operations through digital innovation, AI and customer-centric technology.",
+          "icon": "shield-check",
+          "href": "/industries/insurance/"
         }
       ]
     },
@@ -536,11 +510,11 @@
           },
           {
             "label": "Our Story",
-            "href": "#our-story"
+            "href": "/our-story/"
           },
           {
             "label": "Careers",
-            "href": "#careers"
+            "href": "/careers/"
           },
           {
             "label": "Resources",

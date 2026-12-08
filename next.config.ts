@@ -10,6 +10,10 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  experimental: {
+    // preserve existing experimental options
+    agentUpgrade: "security",
+  },
 };
 
 export default nextConfig;
