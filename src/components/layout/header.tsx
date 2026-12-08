@@ -11,7 +11,7 @@ export default function Header() {
           <Navbar />
         </div>
 
-        <a href="/contact" className="btn btn-primary">
+        <a href="/contact-us/" className="btn btn-primary">
           Let&apos;s Talk <span aria-hidden="true">→</span>
         </a>
       </div>

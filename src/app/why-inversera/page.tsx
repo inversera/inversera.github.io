@@ -220,7 +220,7 @@ export default function WhyUsPage() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/contact" className="btn btn-primary btn--large">
+              <Link href="/contact-us/" className="btn btn-primary btn--large">
                 Let's Talk <ArrowRight size={18} />
               </Link>
               <Link href="/services" className="btn btn-secondary btn--large">

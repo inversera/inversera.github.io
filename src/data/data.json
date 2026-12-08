@@ -17,7 +17,7 @@
     ],
     "headerCta": {
       "label": "Let's Talk",
-      "href": "#contact",
+      "href": "/contact-us",
       "icon": "arrow-up-right"
     }
   },
@@ -43,7 +43,7 @@
       "actions": [
         {
           "label": "Let's Discuss Your Needs",
-          "href": "#contact",
+          "href": "/contact-us",
           "icon": "arrow-right",
           "variant": "primary"
         },
@@ -278,7 +278,7 @@
           "title": "Managed IT Services – ITSM AI/RPA Solutions",
           "description": "Proactive support and maintenance to keep your business running smoothly.",
           "icon": "shield-check",
-          "href": "#managed-it",
+          "href": "/services/managed-it-services/",
           "linkLabel": "Explore Managed IT",
           "linkIcon": "arrow-right"
         }
@@ -304,14 +304,14 @@
           "title": "Understand",
           "description": "We listen to your goals and challenges and assess your current setup.",
           "icon": "search",
-          "href": "#contact"
+          "href": "/contact-us/"
         },
         {
           "number": "02",
           "title": "Plan",
           "description": "Design the right solution and team for your needs.",
           "icon": "file-text",
-          "href": "#contact"
+          "href": "/contact-us/"
         },
         {
           "number": "03",
@@ -325,7 +325,7 @@
           "title": "Grow",
           "description": "Optimize, support and scale together for long-term success.",
           "icon": "chart-no-axes-combined",
-          "href": "#contact"
+          "href": "/contact-us/"
         }
       ]
     },
@@ -350,7 +350,7 @@
       "actions": [
         {
           "label": "Let's Build What's Next",
-          "href": "#contact",
+          "href": "/contact-us/",
           "icon": "arrow-right",
           "variant": "outline"
         }
@@ -378,7 +378,7 @@
           "title": "Sustainable Growth",
           "description": "Long-term partnership focused on your success.",
           "icon": "chart-no-axes-column-increasing",
-          "href": "#contact"
+          "href": "/contact-us/"
         }
       ],
       "visual": {
@@ -445,7 +445,7 @@
       "actions": [
         {
           "label": "More About Our Story",
-          "href": "#our-story-details",
+          "href": "/our-story",
           "icon": "arrow-right",
           "variant": "secondary"
         }
@@ -468,7 +468,7 @@
       "actions": [
         {
           "label": "Start a Conversation",
-          "href": "mailto:hello@inversera.com",
+          "href": "mailto:sheetal@inversera.com",
           "icon": "arrow-right",
           "variant": "primary"
         }
@@ -485,19 +485,19 @@
         "links": [
           {
             "label": "IT Staffing & Team Augmentation",
-            "href": "#staff-augmentation"
+            "href": "/services/it-staffing-team-augmentation/"
           },
           {
             "label": "Cloud & Azure Solutions",
-            "href": "#cloud-azure"
+            "href": "/services/engineering-services/"
           },
           {
-            "label": "Application Development",
-            "href": "#application-development"
+            "label": "Engineering Services",
+            "href": "/services/engineering-services/"
           },
           {
             "label": "Managed IT Services",
-            "href": "#managed-it"
+            "href": "/services/managed-it-services/"
           }
         ]
       },
@@ -506,7 +506,7 @@
         "links": [
           {
             "label": "Why Us",
-            "href": "#why-inversera"
+            "href": "/why-inversera"
           },
           {
             "label": "Our Story",
@@ -515,10 +515,6 @@
           {
             "label": "Careers",
             "href": "/careers/"
-          },
-          {
-            "label": "Resources",
-            "href": "#resources"
           }
         ]
       },
@@ -527,19 +523,11 @@
         "links": [
           {
             "label": "Healthcare",
-            "href": "#healthcare"
+            "href": "/industries/healthcare/"
           },
           {
-            "label": "Financial Services",
-            "href": "#financial-services"
-          },
-          {
-            "label": "Manufacturing",
-            "href": "#manufacturing"
-          },
-          {
-            "label": "Retail & E-commerce",
-            "href": "#retail-ecommerce"
+            "label": "Insurance",
+            "href": "/industries/insurance/"
           }
         ]
       }

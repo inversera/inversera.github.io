@@ -776,12 +776,12 @@ export default function EngineeringServicesPage() {
             </p>
 
             <div className="mt-9 flex flex-wrap justify-center gap-4">
-              <Link href="/contact" className="btn btn-accent btn--large">
+              <Link href="/contact-us/" className="btn btn-accent btn--large">
                 Let's Talk Engineering <ArrowRight size={18} />
               </Link>
 
               <a
-                href="mailto:harshita@inversera.com"
+                href="mailto:sheetal@inversera.com"
                 className="btn btn-secondary btn--large"
               >
                 Email Our Team
