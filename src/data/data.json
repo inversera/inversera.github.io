@@ -414,7 +414,7 @@
           "title": "Healthcare",
           "description": "Secure, compliant and scalable technology solutions.",
           "icon": "hospital",
-          "href": "#healthcare"
+          "href": "/industries/healthcare/"
         },
         {
           "id": "insurance",

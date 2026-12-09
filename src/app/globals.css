@@ -15,7 +15,7 @@
  * Usage:
  *   <p className="eyebrow">OUR SERVICES</p>
  *   <h1 className="heading-1">Your On-Demand <span className="text-accent">IT Department</span></h1>
- *   <a className="btn btn-primary" href="/contact">Let's Talk <span aria-hidden="true">→</span></a>
+ *   <a className="btn btn-primary" href="-us">Let's Talk <span aria-hidden="true">→</span></a>
  */
 
 /* -------------------------------------------------------------------------- */
