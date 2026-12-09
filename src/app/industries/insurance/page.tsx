@@ -154,11 +154,13 @@ const domainAreas = [
   },
   {
     title: "Claims processing",
-    description: "Solutions supporting efficient claims workflows and processing.",
+    description:
+      "Solutions supporting efficient claims workflows and processing.",
   },
   {
     title: "Back-office applications",
-    description: "Applications that support insurance administration and operations.",
+    description:
+      "Applications that support insurance administration and operations.",
   },
 ];
 
@@ -226,7 +228,9 @@ export default function InsuranceIndustryPage() {
         />
         <div className="home-section__inner relative grid items-center gap-12 py-16 md:py-20 lg:min-h-[570px] lg:grid-cols-[1.02fr_0.98fr] lg:gap-8 lg:py-24">
           <div className="max-w-2xl">
-            <p className="eyebrow eyebrow--accent">INSURANCE TECHNOLOGY SOLUTIONS</p>
+            <p className="eyebrow eyebrow--accent">
+              INSURANCE TECHNOLOGY SOLUTIONS
+            </p>
             <h1 className="heading-1 !max-w-[13ch]">
               Transforming Insurance Through{" "}
               <span className="text-accent">Digital Innovation</span>
@@ -237,7 +241,7 @@ export default function InsuranceIndustryPage() {
               technologies.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/contact" className="btn btn-primary btn--large">
+              <Link href="/contact-us/" className="btn btn-primary btn--large">
                 Talk to our team <span aria-hidden="true">→</span>
               </Link>
               <a href="#capabilities" className="btn btn-secondary btn--large">
@@ -318,7 +322,9 @@ export default function InsuranceIndustryPage() {
             </div>
             <div className="absolute -bottom-1 -left-2 hidden rounded-xl border border-[#d7e7f0] bg-white px-4 py-3 shadow-lg sm:block">
               <p className="text-xs font-bold text-[#0b2e63]">Customer first</p>
-              <p className="text-[11px] text-[#6f829b]">Designed around people</p>
+              <p className="text-[11px] text-[#6f829b]">
+                Designed around people
+              </p>
             </div>
           </div>
         </div>
@@ -337,12 +343,12 @@ export default function InsuranceIndustryPage() {
             <p>
               Both general and life insurance industries are facing a wave of
               new digital technologies. Traditional insurance companies are
-              under growing pressure to adapt to a rapidly changing market
-              that values agility and technology adoption.
+              under growing pressure to adapt to a rapidly changing market that
+              values agility and technology adoption.
             </p>
             <p>
-              Inefficiencies across the traditional insurance value chain and
-              an excessive dependence on manual processes can make innovation
+              Inefficiencies across the traditional insurance value chain and an
+              excessive dependence on manual processes can make innovation
               difficult and insurance products expensive. InsurTech companies
               have been at the forefront of this shift, using technology to
               streamline insurance processes and enable more innovative
@@ -350,8 +356,8 @@ export default function InsuranceIndustryPage() {
             </p>
             <p>
               The adoption of digital technologies is helping make insurance
-              more efficient, transparent and customer-centric — creating
-              better experiences and outcomes for consumers.
+              more efficient, transparent and customer-centric — creating better
+              experiences and outcomes for consumers.
             </p>
           </div>
         </div>
@@ -411,11 +417,11 @@ export default function InsuranceIndustryPage() {
                 preparing for what&apos;s ahead.
               </p>
               <p className="mt-5 leading-7 text-[#526b8b]">
-                Our focus is to help insurance companies unlock the potential
-                of digital technologies, make end customers the pivot of their
+                Our focus is to help insurance companies unlock the potential of
+                digital technologies, make end customers the pivot of their
                 businesses, and aim for growth and operational excellence.
               </p>
-              <Link href="/contact" className="btn btn-primary mt-6">
+              <Link href="/contact-us/" className="btn btn-primary mt-6">
                 Discuss your requirements <span aria-hidden="true">→</span>
               </Link>
             </div>
@@ -502,9 +508,9 @@ export default function InsuranceIndustryPage() {
             ))}
           </div>
           <p className="mt-7 max-w-3xl text-sm leading-6 text-white/55">
-            Technology and platform references are presented as supplied and
-            can be expanded with specific versions, implementation experience
-            or case studies as those details become available.
+            Technology and platform references are presented as supplied and can
+            be expanded with specific versions, implementation experience or
+            case studies as those details become available.
           </p>
         </div>
       </section>
@@ -530,7 +536,7 @@ export default function InsuranceIndustryPage() {
             </div>
             <div className="relative mt-8 shrink-0 lg:mt-0">
               <Link
-                href="/contact"
+                href="/contact-us/"
                 className="btn btn-accent btn--large !bg-[#0aa6b5] !text-white"
               >
                 Connect with InversEra <span aria-hidden="true">→</span>

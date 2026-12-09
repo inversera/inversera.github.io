@@ -226,7 +226,10 @@ export default function EngineeringServicesPage() {
               </p>
 
               <div className="mt-8 flex flex-wrap gap-4">
-                <Link href="/contact" className="btn btn-primary btn--large">
+                <Link
+                  href="/contact-us/"
+                  className="btn btn-primary btn--large"
+                >
                   Discuss Your Project
                   <ArrowRight size={18} />
                 </Link>
@@ -460,7 +463,7 @@ export default function EngineeringServicesPage() {
             </div>
 
             <Link
-              href="/contact"
+              href="/contact-us/"
               className="btn btn-accent mt-6 shrink-0 md:mt-0"
             >
               Talk to Our Experts <ArrowRight size={17} />
@@ -542,7 +545,7 @@ export default function EngineeringServicesPage() {
                 })}
               </div>
 
-              <Link href="/contact" className="btn btn-primary mt-8">
+              <Link href="/contact-us/" className="btn btn-primary mt-8">
                 Discuss Your Application <ArrowRight size={17} />
               </Link>
             </div>

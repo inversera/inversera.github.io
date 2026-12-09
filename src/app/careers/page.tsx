@@ -85,7 +85,7 @@ const values = [
 ];
 
 const mailto =
-  "mailto:harshita@inversera.com?subject=Application%20-%20Full%20Stack%20Software%20Engineer%20(Salesforce)";
+  "mailto:sheetal@inversera.com?subject=Application%20-%20Full%20Stack%20Software%20Engineer%20(Salesforce)";
 
 export default function CareersPage() {
   return (
@@ -426,7 +426,7 @@ export default function CareersPage() {
                         Send your resume
                       </a>
                       <p className="mb-0 mt-3 break-all text-center text-xs text-[var(--color-text-muted)]">
-                        harshita@inversera.com
+                        sheetal@inversera.com
                       </p>
                     </div>
                   </div>
@@ -456,7 +456,7 @@ export default function CareersPage() {
           </p>
           <div className="mt-4 text-center">
             <a
-              href="mailto:harshita@inversera.com?subject=General%20Career%20Enquiry"
+              href="mailto:sheetal@inversera.com?subject=General%20Career%20Enquiry"
               className="font-bold text-[var(--color-teal-dark)] underline underline-offset-4"
             >
               Introduce yourself to our team →
@@ -483,7 +483,7 @@ export default function CareersPage() {
               Explore open positions →
             </a>
             <a
-              href="mailto:harshita@inversera.com?subject=Career%20Enquiry%20-%20InversEra"
+              href="mailto:sheetal@inversera.com?subject=Career%20Enquiry%20-%20InversEra"
               className="btn btn-secondary btn--large"
             >
               Contact our hiring team

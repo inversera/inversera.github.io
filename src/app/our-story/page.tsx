@@ -173,7 +173,7 @@ export default function OurStoryPage() {
 
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
-                href="/contact"
+                href="/contact-us/"
                 className="inline-flex items-center gap-2 rounded-lg bg-[#08AAA8] px-6 py-3.5 font-semibold text-white transition hover:bg-[#079491]"
               >
                 Let's start a conversation
@@ -655,7 +655,7 @@ export default function OurStoryPage() {
               </p>
 
               <Link
-                href="/contact"
+                href="-us/"
                 className="mt-9 inline-flex items-center gap-2 rounded-lg bg-[#08AAA8] px-6 py-3.5 font-semibold text-white transition hover:bg-[#079491]"
               >
                 Explore a partnership
@@ -748,7 +748,7 @@ export default function OurStoryPage() {
           </div>
 
           <Link
-            href="/contact"
+            href="/contact-us/"
             className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#08AAA8] px-7 py-4 font-semibold text-white transition hover:bg-[#079491]"
           >
             Talk to our team

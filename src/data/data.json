@@ -3,6 +3,10 @@
     "name": "InversEra",
     "navigation": [
       {
+        "label": "Services",
+        "href": "/services/"
+      },
+      {
         "label": "Why Us",
         "href": "/why-inversera/"
       },
@@ -43,13 +47,13 @@
       "actions": [
         {
           "label": "Let's Discuss Your Needs",
-          "href": "/contact-us",
+          "href": "/contact-us/",
           "icon": "arrow-right",
           "variant": "primary"
         },
         {
           "label": "Explore Our Services",
-          "href": "#services",
+          "href": "/services/",
           "icon": "none",
           "variant": "secondary"
         }
@@ -318,7 +322,7 @@
           "title": "Execute",
           "description": "Deliver with agility, expertise and clear communication.",
           "icon": "settings",
-          "href": "#services"
+          "href": "/services/"
         },
         {
           "number": "04",
@@ -360,13 +364,13 @@
           "title": "Proactive IT",
           "description": "We prevent issues before they become disruptions.",
           "icon": "users",
-          "href": "#services"
+          "href": "/services/"
         },
         {
           "title": "Expert Teams",
           "description": "Right talent onboarded in expected turnaround time.",
           "icon": "gem",
-          "href": "#services"
+          "href": "/services/"
         },
         {
           "title": "Customer First",

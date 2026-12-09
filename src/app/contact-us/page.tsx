@@ -15,13 +15,13 @@ export const metadata: Metadata = {
   description:
     "Get in touch with InversEra for managed IT services, cloud solutions, IT consulting and technology support. Visit our Singapore office or contact our team.",
   alternates: {
-    canonical: "/contact",
+    canonical: "/contact-us",
   },
   openGraph: {
     title: "Contact InversEra | Let's Start a Conversation",
     description:
       "Connect with InversEra for smarter IT solutions and business technology support.",
-    url: "/contact",
+    url: "/contact-us/",
     type: "website",
   },
 };

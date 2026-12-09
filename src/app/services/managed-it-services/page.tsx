@@ -680,7 +680,7 @@ export default function ManagedITServicesPage() {
                 </a>
 
                 <Link
-                  href="/contact"
+                  href="/contact-us/"
                   className="inline-flex items-center gap-2 rounded-xl border border-[#06244b]/20 px-6 py-3 font-semibold text-[#06244b] transition hover:bg-white"
                 >
                   Contact Us

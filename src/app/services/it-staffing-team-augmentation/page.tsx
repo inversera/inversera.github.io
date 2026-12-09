@@ -218,7 +218,10 @@ export default function ITStaffingPage() {
               </p>
 
               <div className="mt-8 flex flex-wrap gap-4">
-                <Link href="/contact" className="btn btn-primary btn--large">
+                <Link
+                  href="/contact-us/"
+                  className="btn btn-primary btn--large"
+                >
                   Let's Build Your Team <ArrowRight size={18} />
                 </Link>
 
@@ -571,7 +574,7 @@ export default function ITStaffingPage() {
                 overhead.
               </p>
 
-              <Link href="/contact" className="btn btn-primary mt-7">
+              <Link href="/contact-us/" className="btn btn-primary mt-7">
                 Discuss Your Requirements
                 <ArrowRight size={17} />
               </Link>
@@ -719,12 +722,12 @@ export default function ITStaffingPage() {
             </p>
 
             <div className="mt-9 flex flex-wrap justify-center gap-4">
-              <Link href="/contact" className="btn btn-accent btn--large">
+              <Link href="/contact-us/" className="btn btn-accent btn--large">
                 Talk to Our Team <ArrowRight size={18} />
               </Link>
 
               <a
-                href="mailto:harshita@inversera.com"
+                href="mailto:sheetal@inversera.com"
                 className="btn btn-secondary btn--large"
               >
                 Email Us

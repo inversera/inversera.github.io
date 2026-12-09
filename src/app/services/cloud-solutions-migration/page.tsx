@@ -744,7 +744,7 @@ export default function CloudSolutionsPage() {
               </a>
 
               <a
-                href="mailto:harshita@inversera.com"
+                href="mailto:sheetal@inversera.com"
                 className="btn btn-secondary btn--large"
               >
                 Email Our Team

@@ -753,7 +753,7 @@ export default function WhyUsPage() {
               </p>
 
               <div className="mt-8 flex flex-wrap justify-center gap-3">
-                <Link href="/contact" className="btn btn-accent btn--large">
+                <Link href="/contact-us/" className="btn btn-accent btn--large">
                   Let's Build What's Next <ArrowRight size={18} />
                 </Link>
                 <Link
