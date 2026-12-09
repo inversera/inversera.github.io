@@ -36,8 +36,8 @@ export const metadata: Metadata = {
 
 const office = {
   city: "Singapore",
-  address: "#11-16, Block 130 Ecopoliton, Singapore",
-  locationURL: "Ecopoliton, Singapore",
+  address: "331 North Bridge Road #22-01/06, Odeon Towers, Singapore 188720",
+  locationURL: "North Bridge Road, Odeon Towers, Singapore 188720",
   email: "sheetal@inversera.com",
   cell: "+6587975001",
 };
@@ -254,7 +254,7 @@ export default function ContactPage() {
 
               <div className="flex items-center justify-between gap-3 p-4">
                 <p className="mb-0 text-sm text-[#526b8b]">
-                  Ecopoliton, Singapore
+                  Odeon Towers, North Bridge Road, Singapore
                 </p>
                 <a
                   href={mapsURL}
