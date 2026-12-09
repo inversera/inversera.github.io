@@ -88,7 +88,7 @@ const services = [
       "Digital Transformation",
     ],
     icon: Cloud,
-    href: "/services/cloud-solutions/",
+    href: "/services/cloud-solutions-migration/",
     color: "from-sky-50 to-indigo-50",
   },
   {

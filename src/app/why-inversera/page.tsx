@@ -463,7 +463,10 @@ export default function WhyUsPage() {
               <li>Coordinated delivery and clear ownership.</li>
             </ul>
 
-            <Link href="/services/it-staffing" className="btn btn-primary mt-8">
+            <Link
+              href="/services/it-staffing-team-augmentation/"
+              className="btn btn-primary mt-8"
+            >
               Explore Our Delivery Model <ArrowRight size={17} />
             </Link>
           </div>

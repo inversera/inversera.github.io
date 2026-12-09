@@ -663,7 +663,7 @@ export default function OurStoryPage() {
               </p>
 
               <Link
-                href="-us/"
+                href="/contact-us/"
                 className="mt-9 inline-flex items-center gap-2 rounded-lg bg-[#08AAA8] px-6 py-3.5 font-semibold text-white transition hover:bg-[#079491]"
               >
                 Explore a partnership
