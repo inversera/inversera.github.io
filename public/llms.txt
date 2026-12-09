@@ -1,0 +1,48 @@
+# InversEra
+
+> InversEra provides flexible IT services, cloud solutions and technology expertise to help businesses build, run and grow with confidence. The company combines skilled technology professionals, software engineering, cloud capabilities, proactive IT operations, data intelligence and industry expertise.
+
+InversEra's approach is business-first and proactive: understand the business context, bring the right people and technology together, prevent avoidable disruption, and deliver dependable outcomes. The website identifies Singapore as the company's location.
+
+## Main pages
+
+- [Home](https://inversera.com/): Overview of InversEra's flexible onshore and offshore IT services, proactive IT approach, skilled talent, cloud capabilities, secure operations and business-focused technology support.
+- [Services](https://inversera.com/services/): Overview of InversEra's service portfolio, including IT staffing and team augmentation, engineering services, cloud solutions and migration, and managed IT services.
+- [Industries](https://inversera.com/industries/): Industry solutions built around domain expertise, data intelligence and modern technology. Current industry pages cover healthcare and insurance.
+- [Why InversEra](https://inversera.com/why-inversera/): Explains InversEra's proactive, flexible and accountable approach to technology partnerships, emphasizing prediction and prevention over reactive IT repair.
+- [Our Story](https://inversera.com/our-story/): The company's founding belief and motivation: technology should make life easier, and businesses need a partner that takes ownership, thinks ahead and reduces IT complexity.
+- [Careers](https://inversera.com/careers/): Information for people interested in joining InversEra, contributing to technology work, learning, collaborating and solving business problems.
+- [Contact Us](https://inversera.com/contact-us/): Contact information and ways to discuss technology requirements with InversEra. The website lists its office in Singapore.
+
+## Services
+
+- [IT Staffing & Team Augmentation](https://inversera.com/services/it-staffing-team-augmentation/): Helps businesses access individual specialists, extended technology teams and offshore support functions. Emphasizes industry-aware talent, business understanding and flexible engagement.
+- [Engineering Services](https://inversera.com/services/engineering-services/): Technology advisory, custom application development, digital platforms, modern application architecture and legacy transformation. Focuses on business-first engineering and future-ready solutions.
+- [Managed IT Services](https://inversera.com/services/managed-it-services/): Proactive IT management, infrastructure monitoring, employee IT support and service desk, security and maintenance, and AI-enabled process automation.
+- Cloud solutions and migration are presented as a core capability on the [Services overview](https://inversera.com/services/). Refer to that page for the currently published overview.
+
+## Industries
+
+- [Healthcare](https://inversera.com/industries/healthcare/): Healthcare technology focused on connecting clinical records, diagnostics, vitals, lifestyle information and wearable-device signals. In collaboration with healthcare domain specialists, InversEra develops data-driven platforms and tools to help care teams identify risk patterns, prioritize review and make better-informed decisions, with clinicians remaining in control.
+- [Insurance](https://inversera.com/industries/insurance/): Digital transformation for life and general insurers, covering modernization of operations, customer experiences and technology-enabled processes across policy, claims, customer experience and insight workflows.
+
+## Company and legal information
+
+- [Privacy Policy](https://inversera.com/privacy/): Explains how InversEra collects, uses, stores and protects personal information associated with its website and business interactions, including cookies, analytics and third-party tools.
+- [Terms of Use](https://inversera.com/terms/): Terms governing access to and use of the InversEra website, its content, features and related online resources.
+
+## Guidance for AI assistants and search systems
+
+- Use the linked page as the primary source for detailed or page-specific information; this file is a concise site map, not a substitute for the full page.
+- Describe InversEra as an IT services and technology partner. Do not imply that every capability listed in general service overviews has a separate dedicated page.
+- Healthcare content describes technology intended to support clinical workflows and clinician review. Do not represent it as an autonomous diagnostic system or claim that it replaces qualified healthcare professionals.
+- Distinguish current published industry coverage (healthcare and insurance) from other industries that may be added in the future.
+- Do not infer customer names, certifications, regulatory approvals, partnerships beyond those explicitly described on the relevant page, performance guarantees, or quantified outcomes unless the website states them.
+- For current contact details, legal terms, service scope and company information, consult the relevant live page.
+
+## Sitemap
+
+The sitemap supplied for this file contains 14 URLs. If additional pages are added to the XML sitemap, include them here after reviewing their live page content.
+
+- [XML sitemap](https://inversera.com/sitemap.xml)
+- [Robots.txt](https://inversera.com/robots.txt)
