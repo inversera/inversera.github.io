@@ -846,7 +846,7 @@ export default function HealthcareIndustryPage() {
                 organization&apos;s next initiative.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">
-                <Link href="-us/" className="btn btn-accent btn--large">
+                <Link href="/contact-us/" className="btn btn-accent btn--large">
                   Talk to our team <ArrowIcon />
                 </Link>
                 <Link

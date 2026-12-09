@@ -17,6 +17,10 @@ const routes = [
     priority: 0.9,
   },
   {
+    path: "/industries/",
+    priority: 0.9,
+  },
+  {
     path: "/why-inversera/",
     priority: 0.8,
   },
