@@ -30,7 +30,22 @@ export const metadata: Metadata = {
   description:
     "Discover why businesses choose InversEra for proactive IT, flexible technology talent, cloud expertise and accountable global delivery.",
   alternates: {
-    canonical: "/why-us",
+    canonical: "/why-us/",
+  },
+  openGraph: {
+    title: "Why InversEra | A Better Way to Work with Technology",
+    description:
+      "Discover why businesses choose InversEra for proactive IT, flexible technology talent, cloud expertise and accountable global delivery.",
+    url: "https://inversera.com/services/it-staffing-team-augmentation/",
+    type: "website",
+    images: [
+      {
+        url: "https://inversera.com/ie.svg",
+        width: 1200,
+        height: 630,
+        alt: "InversEra - IT Staffing and Team Augmentation Services",
+      },
+    ],
   },
 };
 
@@ -757,7 +772,7 @@ export default function WhyUsPage() {
                   Let's Build What's Next <ArrowRight size={18} />
                 </Link>
                 <Link
-                  href="/our-story"
+                  href="/our-story/"
                   className="btn btn-secondary btn--large"
                 >
                   Get to Know Us

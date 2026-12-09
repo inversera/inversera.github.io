@@ -15,6 +15,14 @@ export const metadata: Metadata = {
       "Helping life and general insurers improve operational efficiency and customer experience through digital technology.",
     url: "/industries/insurance",
     type: "website",
+    images: [
+      {
+        url: "https://inversera.com/ie.svg",
+        width: 1200,
+        height: 630,
+        alt: "InversEra - Industries",
+      },
+    ],
   },
 };
 

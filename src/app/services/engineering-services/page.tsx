@@ -40,6 +40,24 @@ export const metadata = {
     "Technology Advisory",
     "Application Maintenance",
   ],
+  alternates: {
+    canonical: "/services/engineering-services/",
+  },
+  openGraph: {
+    title: "Engineering Services & Software Development | InversEra",
+    description:
+      "Build better technology with InversEra's engineering services. We deliver custom software development, application engineering, system integration, and modernization to help businesses innovate and scale.",
+    url: "https://inversera.com/services/engineering-services/",
+    type: "website",
+    images: [
+      {
+        url: "https://inversera.com/ie.svg",
+        width: 1200,
+        height: 630,
+        alt: "InversEra - Engineering Services",
+      },
+    ],
+  },
 };
 
 const advisoryServices = [

@@ -38,6 +38,24 @@ export const metadata = {
     "Hybrid Cloud",
     "Enterprise Cloud Migration",
   ],
+  alternates: {
+    canonical: "/services/cloud-solutions-migration/",
+  },
+  openGraph: {
+    title: "Cloud Solutions & Migration Services | InversEra",
+    description:
+      "Accelerate your digital transformation with InversEra. From cloud strategy and migration to infrastructure optimization, build secure, scalable, and cost-efficient cloud environments.",
+    url: "https://inversera.com/services/cloud-solutions-migration/",
+    type: "website",
+    images: [
+      {
+        url: "https://inversera.com/ie.svg",
+        width: 1200,
+        height: 630,
+        alt: "InversEra - Cloud Solutions and Migration Services",
+      },
+    ],
+  },
 };
 
 const whatsappNumber = "6582359088";

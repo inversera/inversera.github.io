@@ -32,6 +32,24 @@ export const metadata = {
     "Offshore IT Staffing",
     "Onshore IT Staffing",
   ],
+  alternates: {
+    canonical: "/services/it-staffing-team-augmentation/",
+  },
+  openGraph: {
+    title: "IT Staffing & Team Augmentation | InversEra",
+    description:
+      "Build high-performing technology teams with InversEra. Access skilled IT professionals, software engineers, and developers through flexible staffing and team augmentation solutions.",
+    url: "https://inversera.com/services/it-staffing-team-augmentation/",
+    type: "website",
+    images: [
+      {
+        url: "https://inversera.com/ie.svg",
+        width: 1200,
+        height: 630,
+        alt: "InversEra - IT Staffing and Team Augmentation Services",
+      },
+    ],
+  },
 };
 
 const expertise = [

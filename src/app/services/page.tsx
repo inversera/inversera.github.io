@@ -16,6 +16,31 @@ import {
   Zap,
   Building2,
 } from "lucide-react";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "IT Services & Solutions | InversEra",
+  description:
+    "Explore InversEra's IT services, including IT staffing and team augmentation, engineering services, cloud solutions and migration, and managed IT services. Build, scale, and optimize your technology capabilities with us.",
+  alternates: {
+    canonical: "/services/",
+  },
+  openGraph: {
+    title: "IT Services & Technology Solutions | InversEra",
+    description:
+      "From IT staffing and engineering to cloud solutions and managed IT services, InversEra helps businesses build, scale, and manage reliable technology solutions.",
+    url: "https://inversera.com/services/",
+    type: "website",
+    images: [
+      {
+        url: "https://inversera.com/ie.svg",
+        width: 1200,
+        height: 630,
+        alt: "InversEra - IT Services and Technology Solutions",
+      },
+    ],
+  },
+};
 
 const services = [
   {

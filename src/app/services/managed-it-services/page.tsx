@@ -46,6 +46,14 @@ export const metadata: Metadata = {
       "You run the business. We keep IT running. Discover proactive IT support, management and automation solutions.",
     url: "/services/managed-it-services",
     type: "website",
+    images: [
+      {
+        url: "https://inversera.com/ie.svg",
+        width: 1200,
+        height: 630,
+        alt: "InversEra - IT Staffing and Team Augmentation Services",
+      },
+    ],
   },
 };
 

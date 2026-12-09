@@ -449,7 +449,7 @@
       "actions": [
         {
           "label": "More About Our Story",
-          "href": "/our-story",
+          "href": "/our-story/",
           "icon": "arrow-right",
           "variant": "secondary"
         }
@@ -510,7 +510,7 @@
         "links": [
           {
             "label": "Why Us",
-            "href": "/why-inversera"
+            "href": "/why-inversera/"
           },
           {
             "label": "Our Story",
@@ -539,11 +539,11 @@
     "legalLinks": [
       {
         "label": "Privacy Policy",
-        "href": "/privacy"
+        "href": "/privacy/"
       },
       {
         "label": "Terms of Use",
-        "href": "/terms"
+        "href": "/terms/"
       }
     ],
     "copyright": "© {year} InversEra. All rights reserved."

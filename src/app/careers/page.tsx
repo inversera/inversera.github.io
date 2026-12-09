@@ -14,6 +14,14 @@ export const metadata: Metadata = {
       "Build meaningful technology solutions, grow your career, and make a difference with InversEra.",
     url: "/careers",
     type: "website",
+    images: [
+      {
+        url: "https://inversera.com/ie.svg",
+        width: 1200,
+        height: 630,
+        alt: "InversEra - Careers",
+      },
+    ],
   },
 };
 
