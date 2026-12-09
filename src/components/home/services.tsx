@@ -74,7 +74,7 @@ export default function Services() {
       aria-labelledby="services-heading"
       className="home-section overflow-hidden bg-white"
     >
-      <div className="home-section__inner">
+      <div className="home-section__inner mb-4">
         <header className="mb-5 sm:mb-6">
           <p className="eyebrow mb-2">{servicesData.eyebrow}</p>
 

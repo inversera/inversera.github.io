@@ -147,10 +147,10 @@ export default function OurStoryPage() {
   return (
     <main className="overflow-hidden bg-white text-slate-900">
       {/* HERO */}
-      <section className="relative isolate overflow-hidden bg-[#071B36] text-white">
+      <section className="relative isolate overflow-hidden bg-[var(--color-navy-deep)] text-white">
         <div className="absolute inset-0 -z-10">
-          <div className="absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-[#08AAA8]/15 blur-[110px]" />
-          <div className="absolute -bottom-52 -left-40 h-[500px] w-[500px] rounded-full bg-[#123B73]/60 blur-[110px]" />
+          <div className="absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-[var(--color-teal)]/15 blur-[110px]" />
+          <div className="absolute -bottom-52 -left-40 h-[500px] w-[500px] rounded-full bg-[var(--color-navy)]/60 blur-[110px]" />
           <div className="absolute inset-0 opacity-[0.08] [background-image:linear-gradient(rgba(255,255,255,.5)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.5)_1px,transparent_1px)] [background-size:55px_55px]" />
         </div>
 
@@ -161,7 +161,10 @@ export default function OurStoryPage() {
               More than an IT company. A different way of thinking.
             </div>
 
-            <h1 className="max-w-3xl text-4xl font-bold leading-[1.13] tracking-tight sm:text-5xl lg:text-6xl">
+            <h1
+              style={{ color: "var(--color-white)" }}
+              className="max-w-3xl text-4xl font-bold leading-[1.13] tracking-tight sm:text-5xl lg:text-6xl"
+            >
               We started with a simple belief.
               <span className="mt-3 block text-[#20C5BE]">
                 Technology should make life easier.
@@ -174,7 +177,7 @@ export default function OurStoryPage() {
               and genuinely cares about what happens next.
             </p>
 
-            <p className="mt-5 max-w-2xl text-base leading-7 text-slate-400">
+            <p className="mt-5 max-w-2xl text-base leading-7 text-slate-300">
               That belief is why we built InversEra. To turn IT from a constant
               source of complexity into something businesses can depend on.
             </p>
@@ -182,7 +185,8 @@ export default function OurStoryPage() {
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
                 href="/contact-us/"
-                className="inline-flex items-center gap-2 rounded-lg bg-[#08AAA8] px-6 py-3.5 font-semibold text-white transition hover:bg-[#079491]"
+                style={{ color: "var(--color-white)" }}
+                className="inline-flex items-center gap-2 rounded-lg bg-[var(--color-teal)] px-6 py-3.5 font-semibold text-white transition hover:bg-[#079491]"
               >
                 Let's start a conversation
                 <ArrowRight size={18} />
@@ -190,6 +194,7 @@ export default function OurStoryPage() {
 
               <a
                 href="#our-beginning"
+                style={{ color: "var(--color-white)" }}
                 className="inline-flex items-center gap-2 rounded-lg border border-white/25 px-6 py-3.5 font-medium text-white transition hover:bg-white/10"
               >
                 Discover our story
@@ -198,11 +203,11 @@ export default function OurStoryPage() {
           </div>
 
           <div className="relative mx-auto w-full max-w-lg">
-            <div className="absolute -inset-5 rounded-[35px] border border-[#08AAA8]/20 rotate-3" />
+            <div className="absolute -inset-5 rounded-[35px] border border-[var(--color-teal)]/20 rotate-3" />
             <div className="relative overflow-hidden rounded-[28px] border border-white/10 bg-white/5 p-3 shadow-2xl">
               <div className="flex aspect-[5/4] flex-col justify-between rounded-2xl bg-gradient-to-br from-[#123B73] via-[#0C3155] to-[#071B36] p-7 sm:p-9">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#08AAA8]/20 text-[#35D4CB]">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[var(--color-teal)]/20 text-[#35D4CB]">
                     <ShieldCheck size={24} />
                   </div>
                   <span className="text-sm font-medium tracking-wide text-slate-300">
@@ -217,21 +222,21 @@ export default function OurStoryPage() {
                       Make it better before it does.
                     </span>
                   </p>
-                  <div className="mt-7 h-1 w-20 rounded-full bg-[#08AAA8]" />
+                  <div className="mt-7 h-1 w-20 rounded-full bg-[var(--color-teal)]" />
                   <p className="mt-5 text-sm leading-6 text-slate-300">
                     Proactive technology. Human expertise. Business-first
                     thinking.
                   </p>
                 </div>
 
-                <div className="flex items-center justify-between border-t border-white/15 pt-5 text-xs tracking-wider text-slate-400">
+                <div className="flex items-center justify-between border-t border-white/15 pt-5 text-xs tracking-wider text-slate-300">
                   <span>INVERSERA TECHNOLOGIES</span>
                   <span>THINK DIFFERENT. TRANSFORM FASTER.</span>
                 </div>
               </div>
             </div>
             <div className="absolute -bottom-8 -left-6 hidden rounded-2xl border border-white/10 bg-[#102C4C] p-5 shadow-xl sm:block">
-              <p className="text-xs font-medium uppercase tracking-widest text-slate-400">
+              <p className="text-xs font-medium uppercase tracking-widest text-slate-300">
                 Our approach
               </p>
               <p className="mt-1 text-lg font-semibold text-white">
@@ -246,12 +251,12 @@ export default function OurStoryPage() {
       <section id="our-beginning" className="bg-white py-24 sm:py-28">
         <div className="mx-auto grid max-w-7xl gap-16 px-6 sm:px-10 lg:grid-cols-2 lg:items-center">
           <div>
-            <span className="mb-5 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.18em] text-[#08AAA8]">
-              <span className="h-px w-8 bg-[#08AAA8]" />
+            <span className="mb-5 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.18em] text-[var(--color-teal-dark)]">
+              <span className="h-px w-8 bg-[var(--color-teal)]" />
               Where it all began
             </span>
 
-            <h2 className="max-w-xl text-3xl font-bold leading-tight tracking-tight text-[#123B73] sm:text-4xl lg:text-5xl">
+            <h2 className="max-w-xl text-3xl font-bold leading-tight tracking-tight text-[var(--color-navy)] sm:text-4xl lg:text-5xl">
               We saw a problem that businesses had simply learned to live with.
             </h2>
 
@@ -289,22 +294,22 @@ export default function OurStoryPage() {
           </div>
 
           <div className="relative">
-            <div className="absolute -right-4 -top-4 h-32 w-32 rounded-full bg-[#08AAA8]/10 blur-2xl" />
+            <div className="absolute -right-4 -top-4 h-32 w-32 rounded-full bg-[var(--color-teal)]/10 blur-2xl" />
             <div className="relative rounded-[28px] bg-[#F2F7FA] p-7 sm:p-10">
-              <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#123B73] text-white">
+              <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--color-navy)] text-white">
                 <Eye size={27} />
               </div>
 
-              <p className="text-sm font-semibold uppercase tracking-[0.15em] text-[#08AAA8]">
+              <p className="text-sm font-semibold uppercase tracking-[0.15em] text-[var(--color-teal-dark)]">
                 The realisation
               </p>
 
-              <blockquote className="mt-5 text-2xl font-semibold leading-snug text-[#123B73] sm:text-3xl">
+              <blockquote className="mt-5 text-2xl font-semibold leading-snug text-[var(--color-navy)] sm:text-3xl">
                 "Businesses don't need more IT complexity. They need someone who
                 takes responsibility for making it simpler."
               </blockquote>
 
-              <div className="mt-8 h-1 w-16 rounded-full bg-[#08AAA8]" />
+              <div className="mt-8 h-1 w-16 rounded-full bg-[var(--color-teal)]" />
 
               <p className="mt-5 text-sm leading-7 text-slate-500">
                 This became the thinking behind our services, our delivery model
@@ -313,14 +318,14 @@ export default function OurStoryPage() {
             </div>
 
             <div className="relative mt-5 grid grid-cols-2 gap-4">
-              <div className="rounded-2xl bg-[#123B73] p-6 text-white">
+              <div className="rounded-2xl bg-[var(--color-navy)] p-6 text-white">
                 <p className="text-sm text-blue-200">The old approach</p>
                 <p className="mt-3 text-xl font-bold">React & Repair</p>
                 <p className="mt-2 text-sm leading-6 text-blue-100/75">
                   Wait for things to go wrong.
                 </p>
               </div>
-              <div className="rounded-2xl bg-[#E8F8F6] p-6 text-[#123B73]">
+              <div className="rounded-2xl bg-[#E8F8F6] p-6 text-[var(--color-navy)]">
                 <p className="text-sm text-[#078D89]">The InversEra way</p>
                 <p className="mt-3 text-xl font-bold">Predict & Prevent</p>
                 <p className="mt-2 text-sm leading-6 text-slate-600">
@@ -333,8 +338,8 @@ export default function OurStoryPage() {
       </section>
 
       {/* NAME AND PHILOSOPHY */}
-      <section className="relative overflow-hidden bg-[#071B36] py-24 text-white sm:py-28">
-        <div className="absolute -right-40 top-0 h-96 w-96 rounded-full bg-[#08AAA8]/10 blur-[100px]" />
+      <section className="relative overflow-hidden bg-[var(--color-navy-deep)] py-24 text-white sm:py-28">
+        <div className="absolute -right-40 top-0 h-96 w-96 rounded-full bg-[var(--color-teal)]/10 blur-[100px]" />
 
         <div className="relative mx-auto max-w-7xl px-6 sm:px-10">
           <div className="mx-auto max-w-3xl text-center">
@@ -342,7 +347,10 @@ export default function OurStoryPage() {
               What our name stands for
             </span>
 
-            <h2 className="mt-6 text-4xl font-bold tracking-tight sm:text-6xl">
+            <h2
+              style={{ color: "var(--color-white)" }}
+              className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-6xl"
+            >
               Invers<span className="text-[#35C9C1]">Era</span>
             </h2>
 
@@ -350,7 +358,7 @@ export default function OurStoryPage() {
               Inverting a New Era of IT.
             </p>
 
-            <p className="mt-8 text-lg leading-8 text-slate-400">
+            <p className="mt-8 text-lg leading-8 text-slate-300">
               The name represents our willingness to question the traditional
               way of doing things. To invert an outdated model and create a new
               era where technology works for businesses, not the other way
@@ -361,8 +369,13 @@ export default function OurStoryPage() {
           <div className="mt-16 grid gap-6 md:grid-cols-3">
             <div className="rounded-2xl border border-white/10 bg-white/[0.05] p-8">
               <Target className="mb-6 text-[#35C9C1]" size={30} />
-              <h3 className="text-xl font-bold">Invert the old model</h3>
-              <p className="mt-4 text-sm leading-7 text-slate-400">
+              <h3
+                style={{ color: "var(--color-white)" }}
+                className="text-xl font-bold text-white"
+              >
+                Invert the old model
+              </h3>
+              <p className="mt-4 text-sm leading-7 text-slate-300">
                 From reactive IT support to proactive technology management.
                 From unpredictable bills to transparent, flexible engagement
                 models.
@@ -371,8 +384,13 @@ export default function OurStoryPage() {
 
             <div className="rounded-2xl border border-white/10 bg-white/[0.05] p-8">
               <HeartHandshake className="mb-6 text-[#35C9C1]" size={30} />
-              <h3 className="text-xl font-bold">Put people first</h3>
-              <p className="mt-4 text-sm leading-7 text-slate-400">
+              <h3
+                style={{ color: "var(--color-white)" }}
+                className="text-xl font-bold text-white"
+              >
+                Put people first
+              </h3>
+              <p className="mt-4 text-sm leading-7 text-slate-300">
                 From distant vendor relationships to genuine partnerships. From
                 technical jargon to clear conversations and accountable support.
               </p>
@@ -380,8 +398,13 @@ export default function OurStoryPage() {
 
             <div className="rounded-2xl border border-white/10 bg-white/[0.05] p-8">
               <TrendingUp className="mb-6 text-[#35C9C1]" size={30} />
-              <h3 className="text-xl font-bold">Build the next era</h3>
-              <p className="mt-4 text-sm leading-7 text-slate-400">
+              <h3
+                style={{ color: "var(--color-white)" }}
+                className="text-xl font-bold text-white"
+              >
+                Build the next era
+              </h3>
+              <p className="mt-4 text-sm leading-7 text-slate-300">
                 Bringing together human expertise, cloud, automation and AI to
                 help businesses move forward with confidence.
               </p>
@@ -394,11 +417,11 @@ export default function OurStoryPage() {
       <section className="bg-[#F4F8FB] py-24 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 sm:px-10">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#08AAA8]">
+            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--color-teal-dark)]">
               Our purpose
             </span>
 
-            <h2 className="mt-5 text-3xl font-bold tracking-tight text-[#123B73] sm:text-5xl">
+            <h2 className="mt-5 text-3xl font-bold tracking-tight text-[var(--color-navy)] sm:text-5xl">
               Give businesses the freedom to focus on what they do best.
             </h2>
 
@@ -443,7 +466,7 @@ export default function OurStoryPage() {
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E8F8F6] text-[#078F8B]">
                     <Icon size={24} />
                   </div>
-                  <h3 className="mt-6 text-lg font-bold text-[#123B73]">
+                  <h3 className="mt-6 text-lg font-bold text-[var(--color-navy)]">
                     {item.title}
                   </h3>
                   <p className="mt-3 text-sm leading-7 text-slate-600">
@@ -460,10 +483,10 @@ export default function OurStoryPage() {
       <section className="bg-white py-24 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 sm:px-10">
           <div className="max-w-3xl">
-            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#08AAA8]">
+            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--color-teal-dark)]">
               What guides us
             </span>
-            <h2 className="mt-5 text-3xl font-bold tracking-tight text-[#123B73] sm:text-5xl">
+            <h2 className="mt-5 text-3xl font-bold tracking-tight text-[var(--color-navy)] sm:text-5xl">
               Our values aren't words on a wall. They're how we work.
             </h2>
             <p className="mt-6 text-lg leading-8 text-slate-600">
@@ -479,12 +502,12 @@ export default function OurStoryPage() {
               return (
                 <div
                   key={value.title}
-                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:border-[#08AAA8]/50 hover:shadow-xl"
+                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:border-[var(--color-teal)]/50 hover:shadow-xl"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E8F8F6] text-[#078F8B] transition group-hover:bg-[#08AAA8] group-hover:text-white">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E8F8F6] text-[#078F8B] transition group-hover:bg-[var(--color-teal)] group-hover:text-white">
                     <Icon size={23} />
                   </div>
-                  <h3 className="mt-6 text-xl font-bold text-[#123B73]">
+                  <h3 className="mt-6 text-xl font-bold text-[var(--color-navy)]">
                     {value.title}
                   </h3>
                   <p className="mt-4 text-sm leading-7 text-slate-600">
@@ -501,10 +524,10 @@ export default function OurStoryPage() {
       <section className="bg-[#F4F8FB] py-24 sm:py-28">
         <div className="mx-auto grid max-w-7xl gap-14 px-6 sm:px-10 lg:grid-cols-[.9fr_1.1fr]">
           <div>
-            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#08AAA8]">
+            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--color-teal-dark)]">
               A better experience
             </span>
-            <h2 className="mt-5 text-3xl font-bold leading-tight text-[#123B73] sm:text-5xl">
+            <h2 className="mt-5 text-3xl font-bold leading-tight text-[var(--color-navy)] sm:text-5xl">
               Because the experience matters just as much as the technology.
             </h2>
             <p className="mt-7 text-base leading-8 text-slate-600">
@@ -525,11 +548,11 @@ export default function OurStoryPage() {
                 key={item.number}
                 className="flex gap-5 rounded-2xl border border-slate-200 bg-white p-6 sm:p-7"
               >
-                <span className="shrink-0 text-2xl font-bold text-[#08AAA8]">
+                <span className="shrink-0 text-2xl font-bold text-[var(--color-teal-dark)]">
                   {item.number}
                 </span>
                 <div>
-                  <h3 className="text-lg font-bold text-[#123B73]">
+                  <h3 className="text-lg font-bold text-[var(--color-navy)]">
                     {item.title}
                   </h3>
                   <p className="mt-2 text-sm leading-7 text-slate-600">
@@ -546,10 +569,10 @@ export default function OurStoryPage() {
       <section className="bg-white py-24 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 sm:px-10">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#08AAA8]">
+            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--color-teal-dark)]">
               The people behind the purpose
             </span>
-            <h2 className="mt-5 text-3xl font-bold tracking-tight text-[#123B73] sm:text-5xl">
+            <h2 className="mt-5 text-3xl font-bold tracking-tight text-[var(--color-navy)] sm:text-5xl">
               Different strengths. One shared belief.
             </h2>
             <p className="mt-6 text-lg leading-8 text-slate-600">
@@ -578,10 +601,10 @@ export default function OurStoryPage() {
                   </div>
 
                   <div className="flex flex-col p-7 sm:p-8">
-                    <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#08AAA8]">
+                    <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--color-teal-dark)]">
                       {person.role}
                     </span>
-                    <h3 className="mt-3 text-2xl font-bold text-[#123B73]">
+                    <h3 className="mt-3 text-2xl font-bold text-[var(--color-navy)]">
                       {person.name}
                     </h3>
 
@@ -605,7 +628,7 @@ export default function OurStoryPage() {
                           >
                             <CheckCircle2
                               size={17}
-                              className="mt-0.5 shrink-0 text-[#08AAA8]"
+                              className="mt-0.5 shrink-0 text-[var(--color-teal-dark)]"
                             />
                             {focus}
                           </li>
@@ -614,8 +637,11 @@ export default function OurStoryPage() {
                     </div>
 
                     <div className="mt-auto border-t border-slate-100 pt-6">
-                      <Quote size={20} className="text-[#08AAA8]" />
-                      <p className="mt-3 text-sm italic leading-7 text-[#123B73]">
+                      <Quote
+                        size={20}
+                        className="text-[var(--color-teal-dark)]"
+                      />
+                      <p className="mt-3 text-sm italic leading-7 text-[var(--color-navy)]">
                         "{person.quote}"
                       </p>
                     </div>
@@ -634,8 +660,8 @@ export default function OurStoryPage() {
       </section>
 
       {/* OUR DELIVERY PHILOSOPHY */}
-      <section className="relative overflow-hidden bg-[#071B36] py-24 text-white sm:py-28">
-        <div className="absolute -left-40 top-0 h-96 w-96 rounded-full bg-[#123B73]/60 blur-[100px]" />
+      <section className="relative overflow-hidden bg-[var(--color-navy-deep)] py-24 text-white sm:py-28">
+        <div className="absolute -left-40 top-0 h-96 w-96 rounded-full bg-[var(--color-navy)]/60 blur-[100px]" />
 
         <div className="relative mx-auto max-w-7xl px-6 sm:px-10">
           <div className="grid items-center gap-14 lg:grid-cols-2">
@@ -644,7 +670,7 @@ export default function OurStoryPage() {
                 Our way forward
               </span>
 
-              <h2 className="mt-5 text-3xl font-bold leading-tight sm:text-5xl">
+              <h2 className="mt-5 text-3xl font-bold leading-tight text-white! sm:text-5xl">
                 Local accountability. Global expertise. One team.
               </h2>
 
@@ -664,7 +690,8 @@ export default function OurStoryPage() {
 
               <Link
                 href="/contact-us/"
-                className="mt-9 inline-flex items-center gap-2 rounded-lg bg-[#08AAA8] px-6 py-3.5 font-semibold text-white transition hover:bg-[#079491]"
+                style={{ color: "var(--color-white)" }}
+                className="mt-9 inline-flex items-center gap-2 rounded-lg bg-[var(--color-teal)] px-6 py-3.5 font-semibold text-white transition hover:bg-[#079491]"
               >
                 Explore a partnership
                 <ArrowRight size={18} />
@@ -674,16 +701,26 @@ export default function OurStoryPage() {
             <div className="grid grid-cols-2 gap-4">
               <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-7">
                 <Globe2 size={29} className="text-[#35C9C1]" />
-                <h3 className="mt-5 text-xl font-bold">Local presence</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-400">
+                <h3
+                  style={{ color: "var(--color-white)" }}
+                  className="mt-5 text-xl font-bold text-white"
+                >
+                  Local presence
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-300">
                   Singapore-based leadership, communication and accountability.
                 </p>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-7">
                 <Users size={29} className="text-[#35C9C1]" />
-                <h3 className="mt-5 text-xl font-bold">Global talent</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-400">
+                <h3
+                  style={{ color: "var(--color-white)" }}
+                  className="mt-5 text-xl font-bold text-white"
+                >
+                  Global talent
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-300">
                   Access to specialised technical expertise and flexible
                   delivery teams.
                 </p>
@@ -691,8 +728,13 @@ export default function OurStoryPage() {
 
               <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-7">
                 <ShieldCheck size={29} className="text-[#35C9C1]" />
-                <h3 className="mt-5 text-xl font-bold">Proactive IT</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-400">
+                <h3
+                  style={{ color: "var(--color-white)" }}
+                  className="mt-5 text-xl font-bold text-white"
+                >
+                  Proactive IT
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-300">
                   A prevention-led approach to managing technology and
                   operational risks.
                 </p>
@@ -700,8 +742,13 @@ export default function OurStoryPage() {
 
               <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-7">
                 <Sparkles size={29} className="text-[#35C9C1]" />
-                <h3 className="mt-5 text-xl font-bold">Future ready</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-400">
+                <h3
+                  style={{ color: "var(--color-white)" }}
+                  className="mt-5 text-xl font-bold text-white"
+                >
+                  Future ready
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-300">
                   Practical adoption of cloud, automation and emerging
                   technologies.
                 </p>
@@ -714,13 +761,13 @@ export default function OurStoryPage() {
       {/* VISION */}
       <section className="bg-white py-24 sm:py-28">
         <div className="mx-auto max-w-5xl px-6 text-center sm:px-10">
-          <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#08AAA8]">
+          <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--color-teal-dark)]">
             Looking ahead
           </span>
 
-          <h2 className="mt-5 text-3xl font-bold leading-tight text-[#123B73] sm:text-5xl">
+          <h2 className="mt-5 text-3xl font-bold leading-tight text-[var(--color-navy)] sm:text-5xl">
             We aren't just building an IT services company.
-            <span className="block text-[#08AAA8]">
+            <span className="block text-[var(--color-teal-dark)]">
               We're building a better way to work with technology.
             </span>
           </h2>
@@ -732,7 +779,7 @@ export default function OurStoryPage() {
             the confidence that comes from knowing someone is looking ahead.
           </p>
 
-          <p className="mt-7 text-base font-semibold text-[#123B73]">
+          <p className="mt-7 text-base font-semibold text-[var(--color-navy)]">
             Think Different. Transform Faster. Engineer the Next Era.
           </p>
         </div>
@@ -740,12 +787,15 @@ export default function OurStoryPage() {
 
       {/* FINAL CTA */}
       <section className="bg-[#EAF7F6] px-6 py-20 sm:px-10 sm:py-24">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-9 rounded-[28px] bg-[#123B73] px-8 py-12 text-center text-white shadow-xl sm:px-14 lg:flex-row lg:text-left">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-9 rounded-[28px] bg-[var(--color-navy)] px-8 py-12 text-center text-white shadow-xl sm:px-14 lg:flex-row lg:text-left">
           <div className="max-w-2xl">
             <span className="text-sm font-semibold uppercase tracking-[0.16em] text-[#55D4CC]">
               Your next chapter starts here
             </span>
-            <h2 className="mt-4 text-3xl font-bold sm:text-4xl">
+            <h2
+              style={{ color: "var(--color-white)" }}
+              className="mt-4 text-3xl font-bold sm:text-4xl"
+            >
               Let's make technology work better for your business.
             </h2>
             <p className="mt-4 text-base leading-7 text-blue-100/80">
@@ -757,7 +807,8 @@ export default function OurStoryPage() {
 
           <Link
             href="/contact-us/"
-            className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#08AAA8] px-7 py-4 font-semibold text-white transition hover:bg-[#079491]"
+            style={{ color: "var(--color-white)" }}
+            className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[var(--color-teal)] px-7 py-4 font-semibold text-white transition hover:bg-[#079491]"
           >
             Talk to our team
             <ArrowRight size={19} />

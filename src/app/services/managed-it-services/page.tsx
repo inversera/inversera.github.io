@@ -231,7 +231,7 @@ export default function ManagedITServicesPage() {
   return (
     <main className="overflow-hidden bg-white text-slate-800">
       {/* HERO */}
-      <section className="relative isolate overflow-hidden bg-[#06244b] text-white">
+      <section className="relative isolate overflow-hidden bg-[var(--color-navy-deep)] text-white">
         <div className="absolute inset-0 -z-10 opacity-20">
           <div className="absolute -right-32 -top-32 h-[500px] w-[500px] rounded-full border border-cyan-300/30" />
           <div className="absolute -right-20 -top-20 h-[380px] w-[380px] rounded-full border border-cyan-300/30" />
@@ -245,7 +245,10 @@ export default function ManagedITServicesPage() {
               Managed IT Services
             </div>
 
-            <h1 className="max-w-3xl text-4xl leading-tight font-bold tracking-tight sm:text-5xl lg:text-6xl">
+            <h1
+              className="max-w-3xl text-4xl leading-tight font-bold tracking-tight sm:text-5xl lg:text-6xl"
+              style={{ color: "var(--color-white)" }}
+            >
               You Run the Business.
               <span className="mt-2 block text-[#26c5d0]">
                 We Keep IT Running.
@@ -265,6 +268,11 @@ export default function ManagedITServicesPage() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary inline-flex items-center gap-2"
+                style={{
+                  color: "var(--color-white)",
+                  backgroundColor: "var(--color-teal-dark)",
+                  borderColor: "var(--color-teal-dark)",
+                }}
               >
                 Discuss Your IT Needs
                 <ArrowRight size={18} />
@@ -273,6 +281,7 @@ export default function ManagedITServicesPage() {
               <a
                 href="#capabilities"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/30 px-6 py-3 font-semibold text-white transition hover:bg-white/10"
+                style={{ color: "var(--color-white)" }}
               >
                 Explore Capabilities
                 <ArrowDown size={17} />
@@ -301,7 +310,10 @@ export default function ManagedITServicesPage() {
               <div className="mb-6 flex items-center justify-between">
                 <div>
                   <p className="text-sm text-blue-200">IT Operations</p>
-                  <h2 className="mt-1 text-xl font-semibold">
+                  <h2
+                    className="mt-1 text-xl font-semibold"
+                    style={{ color: "var(--color-white)" }}
+                  >
                     A smarter way to manage IT
                   </h2>
                 </div>
@@ -341,7 +353,12 @@ export default function ManagedITServicesPage() {
                       <item.icon size={22} />
                     </div>
                     <div>
-                      <h3 className="font-semibold text-white">{item.title}</h3>
+                      <h3
+                        className="font-semibold text-white"
+                        style={{ color: "var(--color-white)" }}
+                      >
+                        {item.title}
+                      </h3>
                       <p className="mt-1 text-xs text-blue-200">{item.sub}</p>
                     </div>
                     <CheckCircle2
@@ -377,7 +394,10 @@ export default function ManagedITServicesPage() {
             <span className="eyebrow">Overview</span>
             <h2 className="heading-2 mt-4">
               IT Should Work for Your Business,
-              <span className="text-[#0aa6b5]"> Not Against It.</span>
+              <span className="text-[var(--color-teal-dark)]">
+                {" "}
+                Not Against It.
+              </span>
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-slate-600">
               Managing IT takes more than fixing computers and responding to
@@ -389,10 +409,10 @@ export default function ManagedITServicesPage() {
 
           <div className="mt-14 grid gap-10 lg:grid-cols-2 lg:items-center">
             <div className="rounded-3xl bg-[#f2f9fc] p-8 sm:p-10">
-              <div className="mb-6 inline-flex rounded-2xl bg-white p-4 text-[#0aa6b5] shadow-sm">
+              <div className="mb-6 inline-flex rounded-2xl bg-white p-4 text-[var(--color-teal-dark)] shadow-sm">
                 <Laptop size={32} />
               </div>
-              <h3 className="text-2xl font-bold text-[#06244b]">
+              <h3 className="text-2xl font-bold text-[var(--color-navy-deep)]">
                 More Than IT Support.
                 <br />A Technology Partner.
               </h3>
@@ -411,7 +431,7 @@ export default function ManagedITServicesPage() {
 
             <div className="space-y-6">
               <div>
-                <h3 className="text-xl font-bold text-[#06244b]">
+                <h3 className="text-xl font-bold text-[var(--color-navy-deep)]">
                   What does this mean for your business?
                 </h3>
                 <p className="mt-3 leading-relaxed text-slate-600">
@@ -431,7 +451,7 @@ export default function ManagedITServicesPage() {
                 <div key={item} className="flex gap-3">
                   <CheckCircle2
                     size={21}
-                    className="mt-0.5 shrink-0 text-[#0aa6b5]"
+                    className="mt-0.5 shrink-0 text-[var(--color-teal-dark)]"
                   />
                   <p className="text-slate-700">{item}</p>
                 </div>
@@ -448,7 +468,10 @@ export default function ManagedITServicesPage() {
             <span className="eyebrow">Our Capabilities</span>
             <h2 className="heading-2 mt-4">
               Complete IT Management.
-              <span className="text-[#0aa6b5]"> One Connected Approach.</span>
+              <span className="text-[var(--color-teal-dark)]">
+                {" "}
+                One Connected Approach.
+              </span>
             </h2>
             <p className="mt-5 leading-relaxed text-slate-600">
               From day-to-day user support to infrastructure maintenance, our
@@ -464,7 +487,7 @@ export default function ManagedITServicesPage() {
                 className="card group rounded-3xl border border-slate-100 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-9"
               >
                 <div className="mb-6 flex items-center justify-between">
-                  <div className="rounded-2xl bg-[#e8f7fa] p-4 text-[#0aa6b5] transition group-hover:bg-[#0aa6b5] group-hover:text-white">
+                  <div className="rounded-2xl bg-[#e8f7fa] p-4 text-[var(--color-teal-dark)] transition group-hover:bg-[var(--color-teal)] group-hover:text-white">
                     <item.icon size={27} />
                   </div>
                   <span className="text-4xl font-bold text-slate-100">
@@ -472,7 +495,7 @@ export default function ManagedITServicesPage() {
                   </span>
                 </div>
 
-                <h3 className="text-xl font-bold text-[#06244b]">
+                <h3 className="text-xl font-bold text-[var(--color-navy-deep)]">
                   {item.title}
                 </h3>
                 <p className="mt-4 leading-relaxed text-slate-600">
@@ -487,7 +510,7 @@ export default function ManagedITServicesPage() {
                     >
                       <CheckCircle2
                         size={17}
-                        className="mt-0.5 shrink-0 text-[#0aa6b5]"
+                        className="mt-0.5 shrink-0 text-[var(--color-teal-dark)]"
                       />
                       {point}
                     </li>
@@ -507,7 +530,7 @@ export default function ManagedITServicesPage() {
               <span className="eyebrow">ITSM, AI & RPA Solutions</span>
               <h2 className="heading-2 mt-4">
                 Make IT Operations
-                <span className="text-[#0aa6b5]"> Smarter.</span>
+                <span className="text-[var(--color-teal-dark)]"> Smarter.</span>
               </h2>
               <p className="mt-6 leading-relaxed text-slate-600">
                 Modern IT management is not just about maintaining
@@ -520,8 +543,8 @@ export default function ManagedITServicesPage() {
                 to simplify workflows and improve service delivery.
               </p>
 
-              <div className="mt-8 rounded-2xl border-l-4 border-[#0aa6b5] bg-[#f2f9fc] p-5">
-                <p className="font-semibold text-[#06244b]">
+              <div className="mt-8 rounded-2xl border-l-4 border-[var(--color-teal)] bg-[#f2f9fc] p-5">
+                <p className="font-semibold text-[var(--color-navy-deep)]">
                   Move beyond repetitive IT tasks.
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">
@@ -535,14 +558,14 @@ export default function ManagedITServicesPage() {
               {automationServices.map((item) => (
                 <article
                   key={item.title}
-                  className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#0aa6b5]/50 hover:shadow-lg sm:p-7"
+                  className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[var(--color-teal)]/50 hover:shadow-lg sm:p-7"
                 >
                   <div className="flex items-start gap-4">
-                    <div className="shrink-0 rounded-xl bg-[#e8f7fa] p-3 text-[#0aa6b5]">
+                    <div className="shrink-0 rounded-xl bg-[#e8f7fa] p-3 text-[var(--color-teal-dark)]">
                       <item.icon size={25} />
                     </div>
                     <div>
-                      <h3 className="text-lg font-bold text-[#06244b]">
+                      <h3 className="text-lg font-bold text-[var(--color-navy-deep)]">
                         {item.title}
                       </h3>
                       <p className="mt-2 text-sm leading-relaxed text-slate-600">
@@ -559,7 +582,7 @@ export default function ManagedITServicesPage() {
                       >
                         <CheckCircle2
                           size={15}
-                          className="mt-0.5 shrink-0 text-[#0aa6b5]"
+                          className="mt-0.5 shrink-0 text-[var(--color-teal-dark)]"
                         />
                         {point}
                       </div>
@@ -579,7 +602,7 @@ export default function ManagedITServicesPage() {
             <span className="eyebrow">Our Approach</span>
             <h2 className="heading-2 mt-4">
               A Structured Approach to
-              <span className="text-[#0aa6b5]"> Better IT.</span>
+              <span className="text-[var(--color-teal-dark)]"> Better IT.</span>
             </h2>
             <p className="mt-5 text-slate-600">
               We work with you to understand your environment, establish the
@@ -597,7 +620,7 @@ export default function ManagedITServicesPage() {
                 <span className="text-4xl font-bold text-[#b5e8ec]">
                   {step.number}
                 </span>
-                <h3 className="mt-5 text-lg font-bold text-[#06244b]">
+                <h3 className="mt-5 text-lg font-bold text-[var(--color-navy-deep)]">
                   {step.title}
                 </h3>
                 <p className="mt-3 text-sm leading-relaxed text-slate-600">
@@ -614,7 +637,10 @@ export default function ManagedITServicesPage() {
         <div className="container">
           <div className="mx-auto max-w-3xl text-center">
             <span className="eyebrow">Why InversEra</span>
-            <h2 className="heading-2 mt-4 text-white">
+            <h2
+              className="heading-2 mt-4 text-white"
+              style={{ color: "var(--color-white)" }}
+            >
               IT Management Built Around
               <span className="text-[#26c5d0]"> Your Business.</span>
             </h2>
@@ -634,7 +660,12 @@ export default function ManagedITServicesPage() {
                 <div className="mb-5 inline-flex rounded-xl bg-cyan-400/15 p-3 text-[#26c5d0]">
                   <item.icon size={25} />
                 </div>
-                <h3 className="text-lg font-bold text-white">{item.title}</h3>
+                <h3
+                  className="text-lg font-bold text-white"
+                  style={{ color: "var(--color-white)" }}
+                >
+                  {item.title}
+                </h3>
                 <p className="mt-3 text-sm leading-relaxed text-blue-100">
                   {item.description}
                 </p>
@@ -643,7 +674,10 @@ export default function ManagedITServicesPage() {
           </div>
 
           <div className="mt-14 rounded-3xl border border-cyan-300/20 bg-gradient-to-r from-cyan-500/15 to-blue-500/15 p-8 text-center sm:p-12">
-            <h3 className="text-2xl font-bold sm:text-3xl">
+            <h3
+              className="text-2xl font-bold sm:text-3xl"
+              style={{ color: "var(--color-white)" }}
+            >
               We Don't Just Fix Problems.
               <span className="block text-[#26c5d0]">
                 We Work to Prevent Them.
@@ -689,7 +723,7 @@ export default function ManagedITServicesPage() {
 
                 <Link
                   href="/contact-us/"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#06244b]/20 px-6 py-3 font-semibold text-[#06244b] transition hover:bg-white"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#06244b]/20 px-6 py-3 font-semibold text-[var(--color-navy-deep)] transition hover:bg-white"
                 >
                   Contact Us
                   <ArrowRight size={18} />

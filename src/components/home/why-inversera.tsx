@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 import siteData from "../../data/data.json";
 import {
@@ -74,12 +72,16 @@ function FeatureIcon({ name }: { name: string }) {
   switch (name) {
     case "users":
       return <Users {...props} />;
+
     case "gem":
       return <Gem {...props} />;
+
     case "lightbulb":
       return <Lightbulb {...props} />;
+
     case "chart-no-axes-column-increasing":
       return <ChartNoAxesColumnIncreasing {...props} />;
+
     default:
       return <Users {...props} />;
   }
@@ -89,43 +91,46 @@ export default function WhyInversEra() {
   if (!sectionData) return null;
 
   const action = sectionData.actions?.[0];
+  const cards = sectionData.cards ?? [];
 
   return (
     <section
       id="why-inversera"
       aria-labelledby="why-inversera-heading"
-      className="w-full overflow-hidden bg-[#062b52] text-white"
+      className="home-section section--navy relative isolate overflow-hidden"
     >
-      {/* 
-        The shared container controls the section width.
-        Keep the image and content inside it so this section
-        aligns with the other homepage sections.
-      */}
-      <div className="container">
-        <div className="relative isolate grid min-w-0 grid-cols-1 items-center gap-8 py-10 sm:py-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-10 lg:py-14">
-          {/* Background visual */}
-          <div
-            className="pointer-events-none absolute inset-0 -z-10"
-            aria-hidden="true"
-          >
-            <Image
-              src={VISUAL_IMAGE}
-              alt=""
-              fill
-              sizes="(max-width: 1023px) 100vw, 70vw"
-              className="object-cover object-center opacity-60"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#062b52] via-[#062b52]/90 to-[#062b52]/45" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#062b52]/70 via-transparent to-[#062b52]/15" />
-          </div>
+      {/* Full-width decorative background image */}
+      <div
+        className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
+        aria-hidden="true"
+      >
+        <Image
+          src={VISUAL_IMAGE}
+          alt=""
+          fill
+          sizes="100vw"
+          quality={75}
+          className="object-cover object-[65%_center]"
+        />
 
-          {/* Heading and CTA */}
-          <div className="relative z-10 min-w-0">
-            <p className="eyebrow mb-3 text-white/80">{sectionData.eyebrow}</p>
+        {/* Protect text readability */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#06244b] via-[#06244b]/95 to-[#06244b]/65" />
+
+        <div className="absolute inset-0 bg-gradient-to-t from-[#06244b]/80 via-transparent to-[#06244b]/30" />
+
+        {/* Additional mobile contrast */}
+        <div className="absolute inset-0 bg-[#06244b]/30 lg:hidden" />
+      </div>
+
+      <div className="container relative z-10">
+        <div className="grid min-w-0 grid-cols-1 items-center gap-8 py-2 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-10">
+          {/* Main content */}
+          <div className="min-w-0">
+            <p className="eyebrow eyebrow--light">{sectionData.eyebrow}</p>
 
             <h2
               id="why-inversera-heading"
-              className="heading-2 max-w-[20ch] text-balance text-white"
+              className="heading-2 heading--wide text-white"
             >
               {sectionData.heading.parts.map((part, index) => (
                 <span key={`${part.text}-${index}`}>
@@ -139,20 +144,17 @@ export default function WhyInversEra() {
               ))}
             </h2>
 
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">
+            <p className="mt-4 max-w-xl text-[0.95rem] leading-relaxed text-white/85 sm:text-base">
               {sectionData.description}
             </p>
 
             {action && (
               <div className="mt-6">
-                <a
-                  href={action.href}
-                  className="btn inline-flex items-center justify-center gap-2 border border-cyan-400 bg-transparent text-white transition-colors hover:bg-cyan-400/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
-                >
+                <a href={action.href} className="btn btn-secondary btn--large">
                   {action.label}
                   {action.icon === "arrow-right" && (
                     <ArrowRight
-                      size={16}
+                      size={17}
                       aria-hidden="true"
                       focusable="false"
                     />
@@ -162,28 +164,42 @@ export default function WhyInversEra() {
             )}
           </div>
 
-          {/* Feature cards */}
-          <div className="relative z-10 grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4 lg:self-end">
-            {sectionData.cards.map((card) => (
-              <a
-                key={card.title}
-                href={card.href}
-                className="group flex min-w-0 flex-col rounded-xl border border-cyan-300/30 bg-[#07345e]/75 p-4 text-white shadow-sm backdrop-blur-sm transition-colors hover:border-cyan-300/70 hover:bg-[#0a416e]/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300"
-              >
-                <span className="mb-3 flex size-10 items-center justify-center rounded-lg bg-cyan-400/10 text-cyan-300">
-                  <FeatureIcon name={card.icon} />
-                </span>
+          {/* Technology partner feature cards */}
+          {cards.length > 0 && (
+            <div
+              className="grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4"
+              aria-label="Why choose InversEra"
+            >
+              {cards.map((card) => (
+                <a
+                  key={card.title}
+                  href={card.href}
+                  className="group flex min-w-0 flex-col rounded-xl border border-cyan-300/25 bg-[#07345e]/85 p-4 text-white shadow-sm transition-colors duration-200 hover:border-cyan-300/60 hover:bg-[#0a416e]"
+                >
+                  <span className="mb-3 flex size-10 shrink-0 items-center justify-center rounded-lg bg-cyan-400/15 text-cyan-300">
+                    <FeatureIcon name={card.icon} />
+                  </span>
 
-                <h3 className="text-sm leading-snug font-bold text-white">
-                  {card.title}
-                </h3>
+                  <h3 className="text-sm leading-snug font-bold text-white">
+                    {card.title}
+                  </h3>
 
-                <p className="mt-2 text-xs leading-relaxed text-white/75">
-                  {card.description}
-                </p>
-              </a>
-            ))}
-          </div>
+                  <p className="mt-2 text-xs leading-relaxed text-white/75">
+                    {card.description}
+                  </p>
+
+                  <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-cyan-300">
+                    Learn more
+                    <ArrowRight
+                      size={13}
+                      aria-hidden="true"
+                      focusable="false"
+                    />
+                  </span>
+                </a>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </section>

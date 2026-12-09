@@ -1,7 +1,15 @@
 import siteData from "../../data/data.json";
 
-type FooterLink = { label: string; href: string };
-type FooterGroup = { title: string; links: FooterLink[] };
+type FooterLink = {
+  label: string;
+  href: string;
+};
+
+type FooterGroup = {
+  title: string;
+  links: FooterLink[];
+};
+
 type FooterData = {
   brand: string;
   description: string;
@@ -9,63 +17,18 @@ type FooterData = {
   legalLinks: FooterLink[];
   copyright: string;
 };
-type SiteDataShape = { footer?: FooterData };
+
+type SiteDataShape = {
+  footer?: FooterData;
+};
 
 const data = siteData as SiteDataShape;
 const footerData = data.footer;
 
-const footerStyles = `
-  .inversera-footer { color: rgb(255 255 255 / 82%); background: var(--color-navy-deep); }
-  .inversera-footer__main {
-    display: grid;
-    grid-template-columns: minmax(15rem, 1.35fr) repeat(3, minmax(0, 1fr));
-    gap: clamp(2rem, 4vw, 4rem);
-    padding-block: clamp(3rem, 6vw, 4.5rem);
-  }
-  .inversera-footer__brand {
-    display: inline-flex; align-items: center; margin-bottom: 1rem;
-    color: #fff; font-family: var(--font-heading); font-size: 1.7rem;
-    font-weight: 800; letter-spacing: -0.055em; line-height: 1; text-decoration: none;
-  }
-  .inversera-footer__brand-accent { color: #26c5d0; }
-  .inversera-footer__description {
-    max-width: 19rem; margin: 0; color: rgb(255 255 255 / 72%);
-    font-size: 0.925rem; line-height: 1.75;
-  }
-  .inversera-footer__group-title {
-    margin: 0 0 1rem; color: #fff; font-size: 0.9rem;
-    font-weight: 800; letter-spacing: 0.025em;
-  }
-  .inversera-footer__links { display: grid; gap: 0.7rem; margin: 0; padding: 0; list-style: none; }
-  .inversera-footer__link {
-    display: inline-flex; align-items: center; width: fit-content;
-    color: rgb(255 255 255 / 72%); font-size: 0.85rem; line-height: 1.55;
-    text-decoration: none; transition: color 160ms ease;
-  }
-  .inversera-footer__link:hover { color: #45d4dc; }
-  .inversera-footer__link:focus-visible {
-    border-radius: 0.2rem; outline: 3px solid rgb(38 197 208 / 65%); outline-offset: 3px;
-  }
-  .inversera-footer__bottom {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 1rem 2rem; padding-block: 1.2rem; border-top: 1px solid rgb(255 255 255 / 15%);
-  }
-  .inversera-footer__copyright { margin: 0; color: rgb(255 255 255 / 62%); font-size: 0.8rem; }
-  .inversera-footer__legal { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; }
-  .inversera-footer__legal .inversera-footer__link { font-size: 0.8rem; }
-  @media (max-width: 900px) {
-    .inversera-footer__main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; }
-    .inversera-footer__brand-column { grid-column: 1 / -1; }
-  }
-  @media (max-width: 560px) {
-    .inversera-footer__main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.25rem; }
-    .inversera-footer__brand-column { grid-column: 1 / -1; }
-    .inversera-footer__bottom { align-items: flex-start; flex-direction: column; }
-  }
-  @media (prefers-reduced-motion: reduce) { .inversera-footer__link { transition: none; } }
-`;
-
-/** Responsive, data-driven footer. This is a Server Component. */
+/**
+ * Responsive, data-driven footer.
+ * Server Component — no client-side JavaScript required.
+ */
 export default function Footer() {
   if (!footerData) return null;
 
@@ -75,63 +38,74 @@ export default function Footer() {
   );
 
   return (
-    <>
-      <style>{footerStyles}</style>
-      <footer className="inversera-footer">
-        <div className="container inversera-footer__main">
-          <div className="inversera-footer__brand-column">
-            <a
-              className="inversera-footer__brand"
-              href="/"
-              aria-label={`${footerData.brand} home`}
-            >
-              <span>
-                invers
-                <span className="inversera-footer__brand-accent">Era</span>
-              </span>
-            </a>
-            <p className="inversera-footer__description">
-              {footerData.description}
-            </p>
-          </div>
-
-          {footerData.navigationGroups.map((group) => (
-            <nav
-              key={group.title}
-              aria-label={`${group.title} footer navigation`}
-            >
-              <h2 className="inversera-footer__group-title">{group.title}</h2>
-              <ul className="inversera-footer__links">
-                {group.links.map((link) => (
-                  <li key={`${link.label}-${link.href}`}>
-                    <a className="inversera-footer__link" href={link.href}>
-                      {link.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          ))}
-        </div>
-
-        <div className="container inversera-footer__bottom">
-          <p className="inversera-footer__copyright">{copyright}</p>
-          <nav
-            aria-label="Legal navigation"
-            className="inversera-footer__legal"
+    <footer className="section--navy w-full">
+      {/* Main Footer */}
+      <div className="container grid grid-cols-2 gap-x-5 gap-y-10 py-12 md:gap-x-10 md:gap-y-12 md:py-16 lg:grid-cols-[minmax(15rem,1.35fr)_repeat(3,minmax(0,1fr))] lg:gap-x-12">
+        {/* Brand Column */}
+        <div className="col-span-2 min-w-0 lg:col-span-1">
+          <a
+            href="/"
+            aria-label={`${footerData.brand} home`}
+            className="mb-4 inline-flex items-center text-2xl font-extrabold leading-none tracking-tight !text-white no-underline"
           >
-            {footerData.legalLinks.map((link) => (
-              <a
-                className="inversera-footer__link"
-                key={`${link.label}-${link.href}`}
-                href={link.href}
-              >
-                {link.label}
-              </a>
-            ))}
-          </nav>
+            <span>
+              invers<span className="text-[#26c5d0]">Era</span>
+            </span>
+          </a>
+
+          <p className="mb-0 max-w-xs text-sm leading-7 !text-white/75">
+            {footerData.description}
+          </p>
         </div>
-      </footer>
-    </>
+
+        {/* Navigation Groups */}
+        {footerData.navigationGroups.map((group) => (
+          <nav
+            key={group.title}
+            aria-label={`${group.title} footer navigation`}
+            className="min-w-0"
+          >
+            <h2 className="mb-4 text-sm font-extrabold tracking-wide !text-white">
+              {group.title}
+            </h2>
+
+            <ul className="m-0 grid list-none gap-3 p-0">
+              {group.links.map((link) => (
+                <li key={`${link.label}-${link.href}`} className="m-0">
+                  <a
+                    href={link.href}
+                    className="inline-flex text-sm leading-relaxed !text-white/75 no-underline transition-colors duration-200 hover:!text-[#45d4dc] focus-visible:!text-[#45d4dc] motion-reduce:transition-none"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))}
+      </div>
+
+      {/* Footer Bottom */}
+      <div className="container flex flex-col items-start justify-between gap-4 border-t border-white/15 py-5 sm:flex-row sm:items-center sm:gap-6">
+        <p className="mb-0 text-xs leading-relaxed !text-white/60">
+          {copyright}
+        </p>
+
+        <nav
+          aria-label="Legal navigation"
+          className="flex flex-wrap items-center gap-x-6 gap-y-3"
+        >
+          {footerData.legalLinks.map((link) => (
+            <a
+              key={`${link.label}-${link.href}`}
+              href={link.href}
+              className="text-xs !text-white/70 no-underline transition-colors duration-200 hover:!text-[#45d4dc] focus-visible:!text-[#45d4dc] motion-reduce:transition-none"
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </footer>
   );
 }

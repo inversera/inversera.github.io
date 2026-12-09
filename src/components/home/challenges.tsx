@@ -92,7 +92,7 @@ export default function Challenges() {
             return (
               <article
                 key={card.id}
-                className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-sky-100/80 bg-gradient-to-br from-sky-50/80 to-cyan-50/40 transition-shadow duration-200 hover:shadow-md"
+                className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-sky-100/80 bg-gradient-to-br from-sky-50/80 to-cyan-50/40 transition-shadow duration-200 hover:shadow-md mb-4"
               >
                 {imageSrc ? (
                   <div className="relative aspect-[1.75/1.5] w-full overflow-hidden">
